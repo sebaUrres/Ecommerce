@@ -1,0 +1,9 @@
+# Dependencias
+/node_modules
+
+# Archivos de build
+/build
+/dist
+
+# Variables de entorno
+.env
